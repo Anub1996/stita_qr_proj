@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Conference poster: machine learning for polymer identification and characterisation of discarded fishing nets on the Odisha coast.">
+<meta property="og:title" content="Smart Coastal Monitoring">
+<meta property="og:description" content="Machine learning for polymer identification of discarded fishing nets, Odisha coast.">
+<meta property="og:image" content="https://anub1996.github.io/stita_qr_proj/poster-preview.jpg">
+<meta property="og:url" content="https://anub1996.github.io/stita_qr_proj/">
+<style>
+:root { color-scheme: light; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+<title>Smart Coastal Monitoring</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap">
+<style>
+/* Layout: navy masthead band, then one reading column (max 760px): poster image, findings, site table, contact. */
+:root {
+  --bg: #F6F8F9; --surface: #FFFFFF; --fg: #17222C; --muted: #4D5B66; --line: #D5DEE3;
+  --band: #0B2E40; --band-fg: #FFFFFF; --band-muted: #BFD6DE; --accent: #0F766E; --accent-fg: #FFFFFF;
+  --pe: #1B5E8C; --pp: #B21F1F; --blend: #6D4A9C; --pa: #1E7A1E;
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0E1820; --surface: #15232D; --fg: #E6EDF1; --muted: #A7B6C0; --line: #2A3B47;
+    --band: #0A2433; --band-fg: #FFFFFF; --band-muted: #A9C6D1; --accent: #3CB4A9; --accent-fg: #062320;
+    --pe: #6FA8DC; --pp: #F07A7A; --blend: #B79BE0; --pa: #6CC46C; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0E1820; --surface: #15232D; --fg: #E6EDF1; --muted: #A7B6C0; --line: #2A3B47;
+  --band: #0A2433; --band-fg: #FFFFFF; --band-muted: #A9C6D1; --accent: #3CB4A9; --accent-fg: #062320;
+  --pe: #6FA8DC; --pp: #F07A7A; --blend: #B79BE0; --pa: #6CC46C; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.55; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--band); }
+.wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band { background: var(--band); color: var(--band-fg); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 28px); padding-bottom: 28px; }
+.band .wrap { display: flex; flex-direction: column; gap: 10px; }
+.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--band-muted); }
+h1 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(24px, 5.4vw, 36px); line-height: 1.15; text-wrap: balance; }
+.authors { font-weight: 600; font-size: 16px; }
+.affil { font-size: 14px; color: var(--band-muted); }
+main { display: flex; flex-direction: column; gap: 32px; padding-block: 24px 40px; }
+.poster { display: flex; flex-direction: column; gap: 10px; }
+.zoom-box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: auto; -webkit-overflow-scrolling: touch; max-height: 85vh; }
+.zoom-box img { display: block; width: 100%; height: auto; }
+.zoom-box.zoomed img { width: 300%; max-width: none; }
+.poster-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.hint { font-size: 13px; color: var(--muted); }
+button { font: 600 15px/1 var(--font-body); color: var(--accent-fg); background: var(--accent); border: 0; border-radius: 8px; padding: 12px 16px; min-height: 44px; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; }
+button.ghost { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); }
+h2 { margin: 0 0 12px; font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 1.2; color: var(--fg); }
+ol.findings { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; counter-reset: f; }
+ol.findings li { counter-increment: f; display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 8px; }
+ol.findings li::before { content: counter(f); font-family: var(--font-display); font-weight: 700; color: var(--accent); }
+.table-box { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+.chip { display: inline-block; font-weight: 600; font-size: 13px; padding: 2px 8px; border-radius: 999px; border: 1.5px solid currentColor; white-space: nowrap; }
+.pe { color: var(--pe); } .pp { color: var(--pp); } .blend { color: var(--blend); } .pa { color: var(--pa); }
+.bands { font-variant-numeric: tabular-nums; color: var(--muted); }
+.contact { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.email { font-weight: 600; user-select: all; word-break: break-all; }
+.note { font-size: 13px; color: var(--muted); }
+footer { border-top: 1px solid var(--line); padding-block: 16px 28px; font-size: 13px; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="eyebrow">Poster · International Conference · SOA University, Bhubaneswar · 2 Dec 2026</div>
+    <h1>Smart Coastal Monitoring: Machine Learning for Polymer Identification and Characterisation of Discarded Fishing Nets</h1>
+    <div class="authors">Stitaprajnna Pattanayak · Dr. Alok Prasad Das · Prof. Shikha Singh</div>
+    <div class="affil">Department of Life Sciences, Rama Devi Women’s University, Bhubaneswar, Odisha, India</div>
+  </div>
+</header>
+
+<div class="wrap">
+<main>
+  <section class="poster" aria-label="Poster">
+    <div class="zoom-box" id="zoomBox">
+      <img id="posterImg" src="poster-preview.jpg" width="1500" height="2000" alt="Full poster: FTIR spectra, machine-learning plots, study-area map, field photos and SEM images of fishing-net fragments from five Odisha sites" fetchpriority="high">
+    </div>
+    <div class="poster-bar">
+      <span class="hint" id="zoomHint">Tap “Zoom in” to read the poster at full resolution.</span>
+      <button type="button" id="zoomBtn" aria-pressed="false" aria-controls="zoomBox">Zoom in</button>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-findings">
+    <h2 id="h-findings">Key findings</h2>
+    <ol class="findings">
+      <li><span>Discarded nets at five Odisha coastal sites are polyethylene (PE), polypropylene (PP, including a PP/PE blend) and nylon-6. The monofilament gillnet at Konark is nylon-6.</span></li>
+      <li><span>Unsupervised machine learning (PCA and hierarchical clustering) groups the raw ATR-FTIR spectra by polymer with no labels given: PE pair r = 0.93, PP with the PP/PE blend r = 0.96, nylon-6 apart (r ≤ 0.15).</span></li>
+      <li><span>SEM and FTIR agree: the most encrusted fragments (Balugaon and Dhamra PE) carry the strongest clay Si–O bands at 1033/1007 cm⁻¹. Paradip PP shows early oxidation (C=O at 1742 cm⁻¹).</span></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="h-sites">
+    <h2 id="h-sites">Sites and polymers</h2>
+    <div class="table-box">
+      <table>
+        <thead><tr><th scope="col">Site</th><th scope="col">Polymer</th><th scope="col">Key bands (cm⁻¹)</th></tr></thead>
+        <tbody>
+          <tr><td>Dhamra</td><td><span class="chip pe">PE</span></td><td class="bands">2913/2847, 1472, 730/718</td></tr>
+          <tr><td>Paradip</td><td><span class="chip pp">PP</span></td><td class="bands">2950, 1376, 1167, 998, 973</td></tr>
+          <tr><td>Konark (Puri)</td><td><span class="chip pa">Nylon-6</span></td><td class="bands">3295, 1634, 1536</td></tr>
+          <tr><td>Balugaon (Chilika)</td><td><span class="chip pe">PE</span></td><td class="bands">2915/2848, 1472/1462, 730/718</td></tr>
+          <tr><td>Rambha (Chilika)</td><td><span class="chip blend">PP/PE blend</span></td><td class="bands">PP bands + 1472/1462, 730/718</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">ATR-FTIR: PerkinElmer Spectrum Two, diamond ATR, 4 cm⁻¹. SEM: Zeiss, SE1, 10 kV. Quadrat sampling (1 m × 1 m), Mar–Apr 2026. Exploratory study: five fragments, one spectrum each.</p>
+  </section>
+
+  <section aria-labelledby="h-contact">
+    <h2 id="h-contact">Contact</h2>
+    <div class="contact">
+      <span class="email" id="email">pattanayakstitaprajnna@gmail.com</span>
+      <button type="button" class="ghost" id="copyBtn">Copy email</button>
+    </div>
+  </section>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">Department of Life Sciences, Rama Devi Women’s University, Bhubaneswar. FTIR by the Central Instrumentation Facility, OUAT, Bhubaneswar.</div>
+</footer>
+
+<script>
+(function () {
+  var box = document.getElementById('zoomBox');
+  var img = document.getElementById('posterImg');
+  var btn = document.getElementById('zoomBtn');
+  var hint = document.getElementById('zoomHint');
+  btn.addEventListener('click', function () {
+    var zoomed = box.classList.toggle('zoomed');
+    if (zoomed && !img.dataset.full) {
+      img.dataset.full = '1';
+      img.src = 'poster-full.jpg';
+    }
+    btn.textContent = zoomed ? 'Fit to screen' : 'Zoom in';
+    btn.setAttribute('aria-pressed', String(zoomed));
+    hint.textContent = zoomed ? 'Drag to move around the poster.' : 'Tap “Zoom in” to read the poster at full resolution.';
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  var email = document.getElementById('email');
+  copyBtn.addEventListener('click', function () {
+    var text = email.textContent.trim();
+    function selectIt() {
+      var r = document.createRange(); r.selectNodeContents(email);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      copyBtn.textContent = 'Selected — copy it';
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { copyBtn.textContent = 'Copied'; }, selectIt);
+    } else { selectIt(); }
+  });
+})();
+</script>
+</body>
+</html>
