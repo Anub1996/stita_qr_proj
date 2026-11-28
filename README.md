@@ -24,3 +24,4 @@ Each site page has its field quadrat photos, that fragment's ATR-FTIR spectrum w
 - `assets/img/sites/<site>/` — field photos, SEM micrographs and spectrum for each site
 - `poster-preview.jpg`, `poster-full.jpg` — the printed poster
 - `qr/` — QR codes (SVG for print, PNG for screens)
+- `qr/cards/` — labelled QR card per site (`<site>-card.png`, 300 dpi) and all six on one A4 sheet (`all-sites-A4.pdf`)
